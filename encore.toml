@@ -7,4 +7,4 @@ encore = ">=0.1.14"
 description = ""
 readme = "README.md"
 licence = "MIT"
-dependencies = ["path@../std", "path@../ehir-core", "path@../ehir-llvm-backend"]
+dependencies = ["path@../../packages/std", "path@../ehir-core", "path@../ehir-llvm-backend"]
